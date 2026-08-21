@@ -5,12 +5,14 @@
 👁️ Tool sử dụng hoàn toàn thị giác máy tính ( chiếm chuột )
 
 ⚙️ CHức năng cơ bản :
-- tự mua đồ
-- nhận diện lính , trụ , trụ tướng  - tấn công , spam kĩ năng, nâng cấp kĩ năng + tự nâng cấp "khiên vàng thượng giới"
-- rút lui khỏi trụ địch
-- chọn lane cần ra
-- theo lính đồng minh ra lane ...
-( ko tự biến về- ko sử dụng phép bổ trợ - sẽ cập nhật nếu đủ kinh phí ... hi )
+- Tự mua đồ
+- Nhận diện lính , trụ, tướng  - tấn công , spam kĩ năng, nâng cấp kĩ năng + tự nâng cấp "khiên vàng thượng giới"
+- Tự rút lui khỏi trụ địch ( khi ko có lính tràn trụ )
+- Chọn lane cần ra ( mặc định : tắt sẽ tự chọn ngẫu nhiên mỗi phiên )
+- Theo lính đồng minh ra lane ...
+- Tự động biến về 
+- Ko sử dụng phép bổ trợ - sẽ cập nhật nếu đủ kinh phí ... hi !
+- Tất cả logic xử lý thao tác rê / click chuột, gửi phím - đều lấy giá trị [ đường cong/time ] ngẫu nhiên ( giống người thật ) .
 
 🔄 Xử lý các lỗi cơ bản khi mất kết nối tạm thời hoặc sẽ tự vào lại trận hoặc sảnh .
 
@@ -35,6 +37,6 @@ Ko sử dụng kĩ thuật inject dll - đọc bộ nhớ - hook chuột cấp d
 ✅ Chắc chắn ko! :
 Thu thập bất kì thứ gì từ thiết bị của bạn dù chỉ là 1 thứ nhỏ nhất ... nếu có [ mình sẽ hoàn toàn chịu trách nhiệm trước pháp luật ! ]
 
-🔗 GitHub : https://github.com/ngothang2805/Lumina_Bot<br>
-🔗 Facebook : https://www.facebook.com/toolcaycaplolpc/<br>
+🔗 GitHub :  https://github.com/ngothang2805/Lumina_Bot
+🔗 Facebook : https://www.facebook.com/61592456664094
 🔗 Youtube : https://www.youtube.com/@Tool_Cay_Cap_LOL_PC 
