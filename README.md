@@ -1,6 +1,7 @@
 🎮 Tool cày cấp acc liên minh huyền thoại pc
 
 💻 Tool viết bằng ngôn ngữ c++ / nền tảng win 10 /11/8/ ko hỗ trợ kiến trúc 32bit và directx 10
+
 👁️ Tool sử dụng hoàn toàn thị giác máy tính ( chiếm chuột )
 
 ⚙️ CHức năng cơ bản :
